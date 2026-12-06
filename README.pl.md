@@ -11,10 +11,9 @@ Interfejs jest po polsku.
 ## Co potrafi
 
 - Ikona w zasobniku ze stanem połączenia i pozycja menu do włączania i wyłączania Tailscale.
-- **Tryb automatyczny:** na wybranych sieciach Wi-Fi (lub połączeniach przewodowych) Tailscale jest wyłączony, wszędzie indziej włączony. Działa tylko przy zmianie sieci, więc ręczne przełączenie zostaje do następnej zmiany.
+- **Tryb automatyczny:** zaznacz połączenia (Wi-Fi lub przewodowe) w podmenu „Sieci bez Tailscale”. Na nich Tailscale jest wyłączony, wszędzie indziej włączony. Działa tylko przy zmianie sieci, więc ręczne przełączenie zostaje do następnej zmiany.
 - Pauza trybu automatycznego na godzinę.
 - Lista Twoich urządzeń. Kliknięcie kopiuje ich adres IP w Tailscale.
-- Sieci wybierasz spośród zapisanych w NetworkManager.
 - Jedna kopia programu naraz, start po zalogowaniu.
 
 ## Wymagania
@@ -27,19 +26,21 @@ Interfejs jest po polsku.
 
 ## Instalacja
 
-    ./install.sh
-    ts-tray &
+Debian/Ubuntu: pobierz plik `.deb` z [Releases](../../releases/latest), a potem
+
+    sudo apt install ./ts-tray_1.0_all.deb
+
+Program wystartuje przy następnym logowaniu (albo uruchom `ts-tray &`). Inne dystrybucje: `./install.sh`.
 
 Ustawienia są w `~/.config/ts-tray.json`.
 
 ## Ikony
 
-Domyślnie używane są proste, wbudowane ikony. Żeby użyć własnych, wrzuć `ts-on.png` i `ts-off.png` do `~/.local/share/ts-tray/` i uruchom program ponownie.
+Domyślnie używane są standardowe ikony `network-vpn` z Twojego motywu ikon. Żeby użyć własnych, wrzuć `ts-on.png` i `ts-off.png` do `~/.local/share/ts-tray/` i uruchom program ponownie.
 
 ## Ograniczenia
 
-- Sieci są rozpoznawane tylko po nazwie. Obca sieć o tej samej nazwie też wyłączy Tailscale.
-- Połączenia przewodowe są rozpoznawane po nazwie profilu w NetworkManager, która często jest ogólna („Połączenie przewodowe 1”).
+- Połączenia są rozpoznawane po nazwie w NetworkManager (zwykle to nazwa Wi-Fi), więc obca sieć o tej samej nazwie też wyłączy Tailscale. Profile przewodowe mają często ogólne nazwy („Połączenie przewodowe 1”).
 - Sprawdzone na XFCE, Debianie 13 i Tailscale 1.106.
 
 ## Licencja

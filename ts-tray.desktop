@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Tailscale tray
+Comment=Tailscale in the tray with automatic off on chosen networks
+Exec=ts-tray
+X-GNOME-Autostart-Delay=2
+Terminal=false

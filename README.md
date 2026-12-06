@@ -11,10 +11,9 @@ The interface is in Polish.
 ## Features
 
 - Tray icon with the connection state; menu item to turn Tailscale on or off.
-- **Automatic mode:** on the chosen Wi-Fi networks (or wired connections) Tailscale is turned off, anywhere else it is turned on. It acts only when the network changes, so a manual toggle stays until the next change.
+- **Automatic mode:** tick the connections (Wi-Fi or wired) in the "Sieci bez Tailscale" submenu. On them Tailscale is turned off, anywhere else it is turned on. It acts only when the network changes, so a manual toggle stays until the next change.
 - One-hour pause of the automatic mode.
 - List of your devices; clicking one copies its Tailscale IP.
-- Choose the networks from the ones saved in NetworkManager.
 - Single instance, starts at login.
 
 ## Requirements
@@ -27,19 +26,21 @@ The interface is in Polish.
 
 ## Installation
 
-    ./install.sh
-    ts-tray &
+Debian/Ubuntu: download the `.deb` from [Releases](../../releases/latest), then
+
+    sudo apt install ./ts-tray_1.0_all.deb
+
+It starts at your next login (or run `ts-tray &`). Other distributions: `./install.sh`.
 
 Settings live in `~/.config/ts-tray.json`.
 
 ## Icons
 
-Simple built-in icons are used by default. For different icons, put `ts-on.png` and `ts-off.png` into `~/.local/share/ts-tray/` and restart the app.
+The standard `network-vpn` icons of your icon theme are used by default. For different icons, put `ts-on.png` and `ts-off.png` into `~/.local/share/ts-tray/` and restart the app.
 
 ## Limitations
 
-- Networks are matched by name only. A foreign network with the same name will also turn Tailscale off.
-- Wired connections are matched by the NetworkManager profile name, which is often generic ("Wired connection 1").
+- Connections are matched by their NetworkManager name (usually the Wi-Fi name), so a foreign network with the same name will also turn Tailscale off. Wired profiles often have generic names ("Wired connection 1").
 - Tested on XFCE, Debian 13, Tailscale 1.106.
 
 ## License
