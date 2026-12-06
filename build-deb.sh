@@ -2,7 +2,7 @@
 # Builds ts-tray_<version>_all.deb
 set -eu
 cd "$(dirname "$0")"
-VERSION=1.2
+VERSION=1.3
 ROOT=build/ts-tray
 rm -rf build && mkdir -p "$ROOT/DEBIAN" "$ROOT/usr/share/doc/ts-tray"
 install -Dm755 ts-tray "$ROOT/usr/bin/ts-tray"

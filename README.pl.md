@@ -28,7 +28,7 @@ Interfejs jest po polsku.
 
 Debian/Ubuntu: pobierz plik `.deb` z [Releases](../../releases/latest), a potem
 
-    sudo apt install ./ts-tray_1.2_all.deb
+    sudo apt install ./ts-tray_1.3_all.deb
 
 Program wystartuje przy następnym logowaniu (albo uruchom `ts-tray &`). Inne dystrybucje: `./install.sh`.
 

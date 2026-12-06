@@ -28,7 +28,7 @@ The interface is in Polish.
 
 Debian/Ubuntu: download the `.deb` from [Releases](../../releases/latest), then
 
-    sudo apt install ./ts-tray_1.2_all.deb
+    sudo apt install ./ts-tray_1.3_all.deb
 
 It starts at your next login (or run `ts-tray &`). Other distributions: `./install.sh`.
 
