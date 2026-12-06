@@ -2,10 +2,12 @@
 # Builds ts-tray_<version>_all.deb
 set -eu
 cd "$(dirname "$0")"
-VERSION=1.1
+VERSION=1.2
 ROOT=build/ts-tray
 rm -rf build && mkdir -p "$ROOT/DEBIAN" "$ROOT/usr/share/doc/ts-tray"
 install -Dm755 ts-tray "$ROOT/usr/bin/ts-tray"
+install -Dm644 icons/ts-on.png "$ROOT/usr/share/ts-tray/ts-on.png"
+install -Dm644 icons/ts-off.png "$ROOT/usr/share/ts-tray/ts-off.png"
 install -Dm644 ts-tray.desktop "$ROOT/etc/xdg/autostart/ts-tray.desktop"
 install -m644 LICENSE "$ROOT/usr/share/doc/ts-tray/copyright"
 cat > "$ROOT/DEBIAN/control" <<CONTROL
