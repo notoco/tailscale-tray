@@ -28,7 +28,7 @@ The interface is in Polish.
 
 Debian/Ubuntu: download the `.deb` from [Releases](../../releases/latest), then
 
-    sudo apt install ./ts-tray_1.0_all.deb
+    sudo apt install ./ts-tray_1.1_all.deb
 
 It starts at your next login (or run `ts-tray &`). Other distributions: `./install.sh`.
 
@@ -36,7 +36,7 @@ Settings live in `~/.config/ts-tray.json`.
 
 ## Icons
 
-The standard `network-vpn` icons of your icon theme are used by default. For different icons, put `ts-on.png` and `ts-off.png` into `~/.local/share/ts-tray/` and restart the app.
+The standard `network-vpn-symbolic` icons of your icon theme are used by default. For different icons, put `ts-on.png` and `ts-off.png` into `~/.local/share/ts-tray/` and restart the app.
 
 ## Limitations
 

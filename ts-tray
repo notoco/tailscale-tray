@@ -8,7 +8,7 @@ from gi.repository import AyatanaAppIndicator3 as Indicator, Gdk, Gio, GLib, Gtk
 
 CONF = os.path.expanduser("~/.config/ts-tray.json")
 ICONS = os.path.expanduser("~/.local/share/ts-tray")  # optional ts-on.png and ts-off.png
-ON, OFF = ("ts-on", "ts-off") if os.path.exists(ICONS + "/ts-on.png") else ("network-vpn", "network-vpn-disabled")
+ON, OFF = ("ts-on", "ts-off") if os.path.exists(ICONS + "/ts-on.png") else ("network-vpn-symbolic", "network-vpn-disconnected-symbolic")
 SILENT = Gio.SubprocessFlags.STDOUT_SILENCE | Gio.SubprocessFlags.STDERR_SILENCE
 
 cfg = {"home": [], "pause": 0}
